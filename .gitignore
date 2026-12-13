@@ -1,0 +1,16 @@
+# passwords
+.env
+
+# Python files you don't need to share
+venv/
+__pycache__/
+*.pyc
+
+# student data and face encodings
+Images/*
+!Images/README.md
+*.p
+*.pkl
+*.csv
+*.db
+*.sql.backup
